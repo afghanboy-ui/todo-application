@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#f6f7f4">
+		<meta name="description" content="A simple, thoughtful space to organise your daily tasks.">
+		<title>My Daily Tasks</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="#main-content" aria-label="My Daily Tasks home">
+				<span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+				<span>my daily tasks</span>
+			</a>
+			<p class="header-note"><span class="status-dot" aria-hidden="true"></span>A calmer way to plan your day</p>
+		</header>
+
+		<main id="main-content" class="page-shell">
+			<section class="intro" aria-labelledby="page-title">
+				<p class="eyebrow">YOUR DAILY SPACE <span aria-hidden="true">/</span> WEDNESDAY, DECEMBER 30</p>
+				<h1 id="page-title">A clearer view<br class="desktop-break"> of today.</h1>
+				<p class="intro-copy">Keep the important things close. Take the day one task at a time.</p>
+			</section>
+
+			<div class="dashboard-grid">
+				<section class="task-section" aria-labelledby="tasks-heading">
+					<div class="section-heading">
+						<div>
+							<p class="section-kicker">YOUR LIST</p>
+							<h2 id="tasks-heading">Tasks <span class="task-count">05</span></h2>
+						</div>
+						<nav class="filters" aria-label="Filter tasks">
+							<button class="filter-button is-active" type="button" aria-pressed="true">All <span>5</span></button>
+							<button class="filter-button" type="button" aria-pressed="false">Active</button>
+							<button class="filter-button" type="button" aria-pressed="false">Completed</button>
+						</nav>
+					</div>
+
+					<ul class="task-list" aria-label="Daily tasks">
+						<li class="task-item">
+							<label class="task-check" aria-label="Mark Review project proposal as complete">
+								<input type="checkbox">
+								<span class="checkmark" aria-hidden="true"></span>
+							</label>
+							<div class="task-main">
+								<h3 class="task-title">Review project proposal</h3>
+								<div class="task-meta"><span class="priority priority-high">High</span><time datetime="2026-12-30">Today</time></div>
+							</div>
+							<div class="task-actions">
+								<button class="icon-button edit-button" type="button" aria-label="Edit Review project proposal">Edit</button>
+								<button class="icon-button delete-button" type="button" aria-label="Delete Review project proposal">Delete</button>
+							</div>
+						</li>
+						<li class="task-item is-complete">
+							<label class="task-check" aria-label="Mark Send invoice to design client as complete">
+								<input type="checkbox" checked>
+								<span class="checkmark" aria-hidden="true"></span>
+							</label>
+							<div class="task-main">
+								<h3 class="task-title">Send invoice to design client</h3>
+								<div class="task-meta"><span class="priority priority-medium">Medium</span><time datetime="2026-12-30">Today</time></div>
+							</div>
+							<div class="task-actions">
+								<button class="icon-button edit-button" type="button" aria-label="Edit Send invoice to design client">Edit</button>
+								<button class="icon-button delete-button" type="button" aria-label="Delete Send invoice to design client">Delete</button>
+							</div>
+						</li>
+						<li class="task-item">
+							<label class="task-check" aria-label="Mark Pick up groceries for dinner as complete">
+								<input type="checkbox">
+								<span class="checkmark" aria-hidden="true"></span>
+							</label>
+							<div class="task-main">
+								<h3 class="task-title">Pick up groceries for dinner</h3>
+								<div class="task-meta"><span class="priority priority-low">Low</span><time datetime="2026-12-30">Today</time></div>
+							</div>
+							<div class="task-actions">
+								<button class="icon-button edit-button" type="button" aria-label="Edit Pick up groceries for dinner">Edit</button>
+								<button class="icon-button delete-button" type="button" aria-label="Delete Pick up groceries for dinner">Delete</button>
+							</div>
+						</li>
+						<li class="task-item">
+							<label class="task-check" aria-label="Mark Book dentist appointment as complete">
+								<input type="checkbox">
+								<span class="checkmark" aria-hidden="true"></span>
+							</label>
+							<div class="task-main">
+								<h3 class="task-title">Book dentist appointment</h3>
+								<div class="task-meta"><span class="priority priority-medium">Medium</span><time datetime="2026-12-31">Tomorrow</time></div>
+							</div>
+							<div class="task-actions">
+								<button class="icon-button edit-button" type="button" aria-label="Edit Book dentist appointment">Edit</button>
+								<button class="icon-button delete-button" type="button" aria-label="Delete Book dentist appointment">Delete</button>
+							</div>
+						</li>
+						<li class="task-item">
+							<label class="task-check" aria-label="Mark Read a chapter before bed as complete">
+								<input type="checkbox">
+								<span class="checkmark" aria-hidden="true"></span>
+							</label>
+							<div class="task-main">
+								<h3 class="task-title">Read a chapter before bed</h3>
+								<div class="task-meta"><span class="priority priority-low">Low</span><time datetime="2026-12-30">Today</time></div>
+							</div>
+							<div class="task-actions">
+								<button class="icon-button edit-button" type="button" aria-label="Edit Read a chapter before bed">Edit</button>
+								<button class="icon-button delete-button" type="button" aria-label="Delete Read a chapter before bed">Delete</button>
+							</div>
+						</li>
+					</ul>
+					<p class="list-note"><span aria-hidden="true">✳</span> One thing at a time is enough.</p>
+				</section>
+
+				<aside class="create-panel" aria-labelledby="create-heading">
+					<div class="create-heading">
+						<span class="create-icon" aria-hidden="true">+</span>
+						<div>
+							<p class="section-kicker">MAKE A LITTLE SPACE</p>
+							<h2 id="create-heading">Add a task</h2>
+						</div>
+					</div>
+					<form class="task-form">
+						<div class="field-group">
+							<label for="task-title">What needs doing?</label>
+							<input id="task-title" name="task-title" type="text" placeholder="e.g. Plan the week ahead" autocomplete="off">
+						</div>
+						<div class="form-row">
+							<div class="field-group">
+								<label for="due-date">Due date</label>
+								<input id="due-date" name="due-date" type="date" value="2026-12-30">
+							</div>
+							<div class="field-group">
+								<label for="priority">Priority</label>
+								<select id="priority" name="priority">
+									<option value="low">Low</option>
+									<option value="medium" selected>Medium</option>
+									<option value="high">High</option>
+								</select>
+							</div>
+						</div>
+						<button class="add-button" type="button"><span aria-hidden="true">+</span> Add task</button>
+					</form>
+					<div class="panel-footnote"><span aria-hidden="true">↳</span> Small steps still move you forward.</div>
+				</aside>
+			</div>
+		</main>
+
+		<footer class="site-footer">
+			<span>MY DAILY TASKS</span>
+			<span>Made for a little more breathing room.</span>
+		</footer>
+	</body>
+</html>
