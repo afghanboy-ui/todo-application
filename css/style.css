@@ -591,6 +591,10 @@ h1 {
 		grid-row: 1 / span 2;
 	}
 
+	.form-row {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
 	.panel-footnote {
 		align-self: end;
 		margin-top: 20px;
