@@ -38,6 +38,10 @@ todo-application/
 |   `-- 04-mobile-browser.png
 ```
 
+## GitHub repository
+
+Public repository: <https://github.com/afghanboy-ui/todo-application>
+
 ## Run locally
 
 Open `index.html` in a modern web browser. No installation, build step, or server is required. An internet connection is needed to load the optional Google Fonts; the page falls back to system fonts when they are unavailable.
