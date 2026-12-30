@@ -30,9 +30,12 @@ The form, filters, checkboxes, and task action buttons are visual controls only;
 ```text
 todo-application/
 |-- index.html
+|-- css/
+|   `-- style.css
 |-- README.md
-`-- css/
-	`-- style.css
+|-- screenshots/
+|   |-- 03-desktop-browser.png
+|   `-- 04-mobile-browser.png
 ```
 
 ## Run locally
