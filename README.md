@@ -35,7 +35,9 @@ todo-application/
 |-- README.md
 |-- screenshots/
 |   |-- 03-desktop-browser.png
-|   `-- 04-mobile-browser.png
+|   |-- 04-mobile-browser.png
+|   `-- 07-github-repository.png
+|-- submission/DigiSkills_Hands_On_Exercise_01.docx
 ```
 
 ## GitHub repository
